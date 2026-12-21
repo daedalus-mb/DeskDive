@@ -8,6 +8,8 @@
 
 # DeskDive
 
+[![Spark](https://spark.entire.vc/badges/lymvista-deskdive/spark.svg?style=flat&theme=orange&metric=none)](https://spark.entire.vc/mcps/lymvista-deskdive?utm_source=github&utm_medium=readme&utm_campaign=badge&utm_content=flat-orange-none)
+
 **Native Rust open-source desktop control for Linux, macOS, and Windows.**
 **Any model. One ~10–14 MB binary. Instant physical takeover and local confirmation.**
 
